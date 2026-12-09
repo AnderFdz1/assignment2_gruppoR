@@ -250,6 +250,7 @@ const translations = {
         "project.chooseAmount": "Choose a contribution amount",
         "project.chooseAmountText": "Choose an amount to continue.",
         "project.continueDonation": "Continue to donation",
+        "project.continueCustomAmount": "Continue with custom amount",
         "project.checkoutNote": "Donation checkout will be available in the next step.",
         "project.selectedContribution": "Selected contribution: {amount} €.",
 
@@ -710,6 +711,7 @@ const translations = {
         "project.chooseAmount": "Scegli un importo da donare",
         "project.chooseAmountText": "Scegli un importo per continuare.",
         "project.continueDonation": "Continua alla donazione",
+        "project.continueCustomAmount": "Continua con un importo personalizzato",
         "project.checkoutNote": "Il pagamento della donazione sarà disponibile nel prossimo passaggio.",
         "project.selectedContribution": "Contributo selezionato: {amount} €.",
 

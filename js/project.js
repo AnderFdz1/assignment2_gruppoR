@@ -232,6 +232,7 @@ if (shareButton && shareMenu) {
 ========================================= */
 
 const selectedContribution = document.getElementById("selectedContribution");
+const donationButton = document.querySelector(".donation-button");
 
 if (selectedContribution) {
     document.querySelectorAll(".amount-button").forEach(button => {
@@ -245,7 +246,15 @@ if (selectedContribution) {
                 "project.selectedContribution",
                 document.documentElement.lang
             ).replace("{amount}", button.dataset.amount);
-            document.querySelector(".donation-button").href = `checkout.html?amount=${button.dataset.amount}`;
+
+            if (donationButton) {
+                donationButton.dataset.i18n = "project.continueDonation";
+                donationButton.textContent = getTranslation(
+                    "project.continueDonation",
+                    document.documentElement.lang
+                );
+                donationButton.href = `checkout.html?amount=${button.dataset.amount}`;
+            }
         });
     });
 }
