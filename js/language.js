@@ -27,6 +27,8 @@ const translations = {
         "home.intro3": "Crowdfunding enables researchers to finance their ideas, open their laboratories to the community, communicate their work, connect with supporters and partners, and develop project management, fundraising and communication skills.",
         "home.intro4": "Funds TOgether was created to bring research closer to society and diversify its sources of funding. The initiative helps teams turn ideas into concrete projects together with citizens, partners and communities.",
         "home.intro5": "The University of Turin is committed to open, participatory and impactful research, providing tools, skills and resources to support effective fundraising campaigns.",
+        "home.exploreCta": "Check out the projects",
+        "home.heroAlt": "A team collaborating on a crowdfunding project",
 
         // Home - 2026 edition
         "home.edition": "2026 EDITION",
@@ -488,6 +490,8 @@ const translations = {
         "home.intro3": "Il crowdfunding permette ai ricercatori di finanziare le proprie idee, aprire i laboratori alla comunità, comunicare il proprio lavoro, creare relazioni con sostenitori e partner e sviluppare competenze nella gestione dei progetti, nella raccolta fondi e nella comunicazione.",
         "home.intro4": "Funds TOgether nasce per avvicinare la ricerca alla società e diversificare le fonti di finanziamento. L'iniziativa aiuta i gruppi a trasformare le idee in progetti concreti insieme a cittadini, partner e comunità.",
         "home.intro5": "L'Università degli Studi di Torino è impegnata a promuovere una ricerca aperta, partecipata e capace di generare impatto, mettendo a disposizione strumenti, competenze e risorse per realizzare campagne di raccolta fondi efficaci.",
+        "home.exploreCta": "Scopri i progetti",
+        "home.heroAlt": "Un gruppo di lavoro impegnato in un progetto di crowdfunding",
 
         // Home - 2026 edition
         "home.edition": "EDIZIONE 2026",
