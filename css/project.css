@@ -54,7 +54,16 @@
 }
 
 .share-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
     padding: 11px 16px;
+}
+
+.share-icon {
+    flex: 0 0 auto;
+    width: 18px;
+    height: 18px;
 }
 
 .share-button:hover,
@@ -63,11 +72,134 @@
     color: #bd5e4f;
 }
 
-.share-feedback {
-    min-height: 1.4em;
-    margin-top: 8px;
+.share-button:focus-visible {
+    outline: 2px solid #bd5e4f;
+    outline-offset: 2px;
+}
+
+.share-widget {
+    position: relative;
+    display: inline-block;
+}
+
+.share-menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    z-index: 900;
+
+    width: 280px;
+    max-width: calc(100vw - 32px);
+    max-height: calc(100vh - 24px);
+    overflow-y: auto;
+    padding: 8px;
+
+    background: #ffffff;
+    border: 1px solid #e6e9ed;
+    border-radius: 10px;
+    box-shadow: 0 14px 35px rgba(35, 50, 70, 0.18);
+}
+
+.share-menu.share-menu-above {
+    top: auto;
+    bottom: calc(100% + 8px);
+}
+
+.share-menu[hidden] {
+    display: none;
+}
+
+.share-menu-title {
+    margin: 2px 0 4px;
+    padding: 2px 12px;
     color: #526071;
-    font-size: 0.85rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+.share-menu-divider {
+    height: 1px;
+    margin: 6px 8px;
+    background: #edf0f3;
+}
+
+.share-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 6px 12px;
+
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+
+    color: #263b55;
+    font: inherit;
+    font-size: 0.92rem;
+    font-weight: 700;
+    text-align: left;
+    cursor: pointer;
+
+    transition: background-color 0.15s ease;
+}
+
+.share-option:hover,
+.share-option:focus-visible {
+    background: #f3f5f7;
+    outline: none;
+}
+
+.share-option:focus-visible {
+    box-shadow: inset 0 0 0 2px #bd5e4f;
+}
+
+.share-option-icon {
+    flex: 0 0 auto;
+    display: grid;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #eef1f4;
+    color: #526071;
+}
+
+.share-option-icon svg {
+    width: 18px;
+    height: 18px;
+}
+
+.share-option[data-share-network="whatsapp"] .share-option-icon {
+    background: #e3f9ed;
+    color: #1faf55;
+}
+
+.share-option[data-share-network="facebook"] .share-option-icon {
+    background: #e7f0fe;
+    color: #1877f2;
+}
+
+.share-option[data-share-network="telegram"] .share-option-icon {
+    background: #e4f5fb;
+    color: #229ed9;
+}
+
+.share-option[data-share-network="x"] .share-option-icon {
+    background: #eef0f2;
+    color: #0f1419;
+}
+
+.share-option[data-share-network="linkedin"] .share-option-icon {
+    background: #e6f0fa;
+    color: #0a66c2;
+}
+
+.share-option[data-share-network="email"] .share-option-icon {
+    background: #f0f2f5;
+    color: #526071;
 }
 
 .funding-panel {

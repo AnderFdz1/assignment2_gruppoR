@@ -160,6 +160,14 @@ const translations = {
         "project.subtitle": "Citizens and researchers map heat islands across Turin to design cooler, healthier neighbourhoods.",
         "project.attribution": "A University of Turin research project",
         "project.share": "Share this project",
+        "project.shareMenuTitle": "Share this project",
+        "project.shareCopy": "Copy link",
+        "project.shareWhatsapp": "WhatsApp",
+        "project.shareFacebook": "Facebook",
+        "project.shareTelegram": "Telegram",
+        "project.shareX": "X (Twitter)",
+        "project.shareLinkedin": "LinkedIn",
+        "project.shareEmail": "Email",
         "project.campaignStatus": "CAMPAIGN STATUS",
         "project.activeCampaign": "Active campaign",
         "project.active": "Active",
@@ -243,9 +251,6 @@ const translations = {
         "project.chooseAmountText": "Choose an amount to continue.",
         "project.continueDonation": "Continue to donation",
         "project.checkoutNote": "Donation checkout will be available in the next step.",
-        "project.shareCopied": "Project link copied to your clipboard.",
-        "project.shareComplete": "Thanks for sharing this project.",
-        "project.shareError": "Unable to share this project right now.",
         "project.selectedContribution": "Selected contribution: {amount} €.",
 
         // Support page
@@ -433,7 +438,7 @@ const translations = {
         "faq.q16": "What do the success rate and average overfunding figures mean?",
         "faq.a16": "The success rate is the share of past Funds TOgether campaigns that reached their funding goal; the site reports 100% so far. Average overfunding is the average percentage by which past campaigns exceeded their goal, reported as 369%. These are historical results, not a guarantee that a future campaign will succeed or exceed its target.",
         "faq.q17": "How can I follow or share a campaign?",
-        "faq.a17": "Every project page has a funding panel, News & Updates, Comments and Supporters sections, so you can follow progress without creating an account. Use the “Share this project” button to send the link through your device or copy it to your clipboard.",
+        "faq.a17": "Every project page has a funding panel, News & Updates, Comments and Supporters sections, so you can follow progress without creating an account. Use the “Share this project” button to copy the link or share it directly on WhatsApp, Facebook, Telegram, X, LinkedIn or by email.",
         "faq.q18": "How do I apply to launch a campaign?",
         "faq.a18": "Use the “Launch a Campaign” button and complete the application form with your details, project description, funding goal and team information. This is an application, not an instant publication: the University reviews submissions and selects up to five projects for the edition.",
         "faq.q19": "What is the minimum funding goal, and what does it represent?",
@@ -615,6 +620,14 @@ const translations = {
         "project.subtitle": "Cittadini e ricercatori mappano le isole di calore a Torino per progettare quartieri più freschi e salubri.",
         "project.attribution": "Un progetto di ricerca dell'Università degli Studi di Torino",
         "project.share": "Condividi il progetto",
+        "project.shareMenuTitle": "Condividi il progetto",
+        "project.shareCopy": "Copia link",
+        "project.shareWhatsapp": "WhatsApp",
+        "project.shareFacebook": "Facebook",
+        "project.shareTelegram": "Telegram",
+        "project.shareX": "X (Twitter)",
+        "project.shareLinkedin": "LinkedIn",
+        "project.shareEmail": "Email",
         "project.campaignStatus": "STATO DELLA CAMPAGNA",
         "project.activeCampaign": "Campagna attiva",
         "project.active": "Attiva",
@@ -698,9 +711,6 @@ const translations = {
         "project.chooseAmountText": "Scegli un importo per continuare.",
         "project.continueDonation": "Continua alla donazione",
         "project.checkoutNote": "Il pagamento della donazione sarà disponibile nel prossimo passaggio.",
-        "project.shareCopied": "Il link del progetto è stato copiato negli appunti.",
-        "project.shareComplete": "Grazie per aver condiviso il progetto.",
-        "project.shareError": "Non è possibile condividere il progetto in questo momento.",
         "project.selectedContribution": "Contributo selezionato: {amount} €.",
 
         // Support page
@@ -886,7 +896,7 @@ const translations = {
         "faq.q16": "Cosa indicano il tasso di successo e l'overfunding medio?",
         "faq.a16": "Il tasso di successo è la percentuale delle campagne passate di Funds TOgether che hanno raggiunto l'obiettivo di raccolta; il sito riporta il 100% fino ad oggi. L'overfunding medio è la percentuale media di cui le campagne passate hanno superato il proprio obiettivo, indicata come 369%. Si tratta di risultati storici, non di una garanzia che una futura campagna avrà successo o supererà il proprio obiettivo.",
         "faq.q17": "Come posso seguire o condividere una campagna?",
-        "faq.a17": "Ogni pagina di progetto include un pannello della raccolta, le sezioni Notizie e aggiornamenti, Commenti e Sostenitori, quindi puoi seguire i progressi senza creare un account. Usa il pulsante «Condividi il progetto» per inviare il link tramite il tuo dispositivo o copiarlo negli appunti.",
+        "faq.a17": "Ogni pagina di progetto include un pannello della raccolta, le sezioni Notizie e aggiornamenti, Commenti e Sostenitori, quindi puoi seguire i progressi senza creare un account. Usa il pulsante «Condividi il progetto» per copiare il link o condividerlo direttamente su WhatsApp, Facebook, Telegram, X, LinkedIn o via email.",
         "faq.q18": "Come faccio a candidarmi per lanciare una campagna?",
         "faq.a18": "Usa il pulsante «Lancia una campagna» e compila il modulo di candidatura con i tuoi dati, la descrizione del progetto, l'obiettivo di raccolta e le informazioni sul team. È una candidatura, non una pubblicazione immediata: l'Università esamina le proposte e seleziona fino a cinque progetti per l'edizione.",
         "faq.q19": "Qual è l'obiettivo minimo di raccolta e cosa rappresenta?",
@@ -1171,7 +1181,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Close dropdown with Escape
     document.addEventListener("keydown", event => {
-        if (event.key === "Escape") {
+        if (event.key === "Escape" && selector.classList.contains("open")) {
             selector.classList.remove("open");
             languageButton.setAttribute("aria-expanded", "false");
             languageButton.focus();
