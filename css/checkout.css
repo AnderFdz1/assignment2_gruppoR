@@ -48,6 +48,9 @@
 .summary-row, .summary-total { display: flex; justify-content: space-between; gap: 15px; padding: 13px 0; border-top: 1px solid #e6e9ed; }
 .summary-total { color: #263b55; font-size: 1.2rem; font-weight: 800; }
 .summary-change { display: inline-block; margin-top: 8px; color: #bd5e4f; font-size: .88rem; font-weight: 700; }
+.anonymous-option { margin-top: 18px; padding: 15px 16px; border: 2px solid #f0c2b8; border-radius: 8px; background: #fff8f5; }
+.anonymous-option:has(input:checked) { border-color: #e87567; box-shadow: 0 0 0 2px rgba(232,117,103,.18); }
+.field-note { margin-top: -2px; color: #687586; font-size: .82rem; }
 .is-hidden { display: none; }
 @media (max-width: 900px) { .support-layout { grid-template-columns: 1fr; } .contribution-summary { position: static; grid-row: 1; } }
 @media (max-width: 650px) { .amount-options, .payment-options, .form-grid { grid-template-columns: 1fr 1fr; } .custom-choice { grid-column: 1 / -1; } .checkout-section { padding: 24px 20px; } .terms-row { padding-left: 20px; padding-right: 20px; } .submit-button { margin-left: 20px; margin-right: 20px; } }

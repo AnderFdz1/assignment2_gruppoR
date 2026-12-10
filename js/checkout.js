@@ -24,7 +24,8 @@ function setError(id, message) {
     const error = document.getElementById(id);
     error.textContent = message;
     error.classList.toggle("has-error", Boolean(message));
-    const field = error.previousElementSibling;
+    let field = error.previousElementSibling;
+    if (field && field.classList.contains("field-note")) field = field.previousElementSibling;
     if (field && (field.tagName === "INPUT" || field.tagName === "DIV")) {
         field.classList.toggle("input-error", Boolean(message));
     }

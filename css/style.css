@@ -1017,6 +1017,16 @@ h3 {
     font-size: 0.75rem;
 }
 
+.language-globe {
+    flex: 0 0 auto;
+    width: 16px;
+    height: 16px;
+}
+
+.language-label {
+    font-weight: 600;
+}
+
 .language-dropdown {
     display: none;
     position: absolute;

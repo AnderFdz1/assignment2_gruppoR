@@ -28,8 +28,8 @@
                 <a href="../index.html#services" class="link-inactive" aria-disabled="true" tabindex="-1" data-i18n="nav.services">Services</a>
                 <a href="../index.html#login" class="link-inactive" aria-disabled="true" tabindex="-1" data-i18n="nav.login">Login</a>
                 <div class="language-selector">
-                    <button class="language-button" type="button" aria-label="Change language" aria-expanded="false">
-                        <span id="current-language">EN</span><span class="language-arrow" aria-hidden="true">▾</span>
+                    <button class="language-button" type="button" aria-label="Change language: EN" aria-expanded="false">
+                        <svg class="language-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18Z"/></svg><span class="language-label" data-i18n="nav.language">Language:</span><span id="current-language">EN</span><span class="language-arrow" aria-hidden="true">▾</span>
                     </button>
                     <div class="language-dropdown">
                         <button type="button" data-language="en">🇬🇧 English</button>
@@ -81,7 +81,14 @@
 
                 <section class="checkout-section" aria-labelledby="personal-heading">
                     <h2 id="personal-heading" data-i18n="support.personalInfo">Your information</h2>
-                    <p class="section-help" data-i18n="support.emailHelp">Used only for this simulated confirmation.</p>
+                    <p class="section-help" data-i18n="support.personalHelp">First choose whether your name can be shown, then tell us where to send your receipt.</p>
+                    <div class="checkbox-row anonymous-option">
+                        <input id="anonymous" type="checkbox" aria-describedby="anonymous-help">
+                        <label for="anonymous">
+                            <strong data-i18n="support.anonymous">Donate anonymously</strong>
+                            <small id="anonymous-help" data-i18n="support.anonymousHelp">Your name will not appear in the public list of supporters. If you select this, you do not need to enter your first name and surname.</small>
+                        </label>
+                    </div>
                     <div class="form-grid">
                         <div class="form-field">
                             <label for="firstName" data-i18n="support.firstName">First name</label>
@@ -95,16 +102,10 @@
                         </div>
                         <div class="form-field full-field">
                             <label for="email" data-i18n="support.email">Email address</label>
-                            <input id="email" type="email" autocomplete="email">
+                            <input id="email" type="email" autocomplete="email" aria-describedby="email-note">
                             <p class="field-error" id="emailError" role="alert"></p>
+                            <p class="field-note" id="email-note" data-i18n="support.emailNote">We only use your email to send you the receipt for your donation.</p>
                         </div>
-                    </div>
-                    <div class="checkbox-row">
-                        <input id="anonymous" type="checkbox">
-                        <label for="anonymous">
-                            <strong data-i18n="support.anonymous">Make my contribution anonymous</strong>
-                            <small data-i18n="support.anonymousHelp">Your name and surname are optional and will not be shown publicly. An email is still needed to complete this prototype.</small>
-                        </label>
                     </div>
                 </section>
 

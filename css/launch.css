@@ -48,8 +48,9 @@
 .checklist { list-style: none; }
 .checklist li { position: relative; margin-bottom: 11px; padding-left: 24px; color: #526071; font-size: .9rem; }
 .checklist li::before { content: "✓"; position: absolute; left: 0; color: #df765f; font-weight: 800; }
-.aside-link { display: inline-block; margin-top: 14px; color: #bd5e4f; font-size: .9rem; font-weight: 700; }
+.aside-link { display: block; width: fit-content; margin-top: 14px; color: #bd5e4f; font-size: .9rem; font-weight: 700; }
 .aside-link:hover { text-decoration: underline; }
+.aside-link + .aside-link { margin-top: 8px; }
 
 .launch-success { max-width: 720px; margin: 0 auto; padding: 55px; text-align: center; box-shadow: 0 8px 25px rgba(35, 50, 70, .08); }
 .launch-success-icon { display: inline-grid; width: 58px; height: 58px; margin-bottom: 20px; place-items: center; border-radius: 50%; background: #e4f4eb; color: #23764a; font-size: 2rem; font-weight: 800; }
